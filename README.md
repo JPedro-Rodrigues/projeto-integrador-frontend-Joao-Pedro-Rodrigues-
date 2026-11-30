@@ -101,13 +101,6 @@ O projeto pode ser executado localmente de duas maneiras:
 | Acessibilidade dos controles | js/script.js | aria-expanded e aria-live |
 | Integração JavaScript/HTML | index.html e js/script.js | Inclusão do script com defer |
 
-**Observações sobre requisitos ainda pendentes:**
-
-- O vídeo atualmente possui apenas uma fonte MP4. Ainda não foram adicionados os dois formatos, poster e preload comentado.
-- O projeto ainda não possui gráfico em SVG ou Canvas.
-- A aplicação dos requisitos de repositório, commits, Pull Requests e README deve ser conferida diretamente no GitHub.
-- As capturas de tela devem ser adicionadas antes da entrega.
-
 ## 7. Autor
 
 **Nome:** João Pedro Rodrigues Fábio
